@@ -1,0 +1,407 @@
+[
+  {
+    "slug": "hvac-missed-call",
+    "title": "HVAC Missed Call Recovery",
+    "category": "SMS & FOLLOW-UP",
+    "tagline": "Turn an unanswered call into a conversation.",
+    "problem": "An HVAC team is out on jobs and an inbound call goes unanswered.",
+    "steps": [
+      {
+        "label": "Missed call",
+        "detail": "An inbound call goes to voicemail."
+      },
+      {
+        "label": "SMS reply",
+        "detail": "The caller receives a text asking what they need."
+      },
+      {
+        "label": "Lead captured",
+        "detail": "The caller replies with their address and a cooling issue."
+      },
+      {
+        "label": "Dispatch notified",
+        "detail": "A lead record is logged and scheduled follow-ups stop."
+      }
+    ],
+    "status": "Structurally validated n8n workflow",
+    "accent": "#b8f77d"
+  },
+  {
+    "slug": "hvac-booking",
+    "title": "HVAC Lead Response & Booking",
+    "category": "BOOKING & DISPATCH",
+    "tagline": "Move a qualified enquiry to a confirmed appointment.",
+    "problem": "Enquiries arrive from different sources and the office has to check the service calendar.",
+    "steps": [
+      {
+        "label": "New enquiry",
+        "detail": "A website form submits a repair request."
+      },
+      {
+        "label": "Availability checked",
+        "detail": "The workflow checks the service calendar and drive-time buffer."
+      },
+      {
+        "label": "Slot offered",
+        "detail": "An available appointment is held and offered by text."
+      },
+      {
+        "label": "Booking confirmed",
+        "detail": "The customer replies YES and the hold becomes a booking."
+      }
+    ],
+    "status": "Structurally validated n8n workflow",
+    "accent": "#91e8fd"
+  },
+  {
+    "slug": "hvac-support",
+    "title": "HVAC Customer Support",
+    "category": "AI SUPPORT & SERVICE",
+    "tagline": "Route customer questions and keep staff in control.",
+    "problem": "An office receives routine questions, rescheduling requests and new jobs in the same queue.",
+    "steps": [
+      {
+        "label": "Message received",
+        "detail": "A customer asks to move tomorrow’s service visit."
+      },
+      {
+        "label": "Intent identified",
+        "detail": "The support workflow recognizes a rescheduling request."
+      },
+      {
+        "label": "Staff review",
+        "detail": "The proposed change is sent to the office for approval."
+      },
+      {
+        "label": "Ticket tracked",
+        "detail": "The customer receives an acknowledgement and the ticket remains visible."
+      }
+    ],
+    "status": "Structurally validated n8n workflow",
+    "accent": "#e0b5ff"
+  },
+  {
+    "slug": "dental-receptionist",
+    "title": "Dental AI Receptionist",
+    "category": "VOICE AI",
+    "tagline": "Capture appointment requests when the front desk is busy.",
+    "problem": "A dental practice needs a consistent way to capture calls and follow up.",
+    "steps": [
+      {
+        "label": "Call answered",
+        "detail": "The sample caller asks for a cleaning appointment."
+      },
+      {
+        "label": "Details captured",
+        "detail": "The assistant collects the caller’s name and preferred day."
+      },
+      {
+        "label": "Handoff created",
+        "detail": "The booking request is sent to the reception team."
+      },
+      {
+        "label": "Follow-up queued",
+        "detail": "The workflow records the call for follow-up and reporting."
+      }
+    ],
+    "status": "Vapi setup and n8n workflow samples",
+    "accent": "#ffd48b"
+  },
+  {
+    "slug": "whatsapp-crm",
+    "title": "WhatsApp AI & CRM Integration",
+    "category": "WHATSAPP & CRM",
+    "tagline": "Connect a WhatsApp conversation to a CRM workflow.",
+    "problem": "A team receives sales questions on WhatsApp and needs a tracked route for follow-up.",
+    "steps": [
+      {
+        "label": "Message received",
+        "detail": "A prospect asks for availability in WhatsApp."
+      },
+      {
+        "label": "Intent classified",
+        "detail": "The workflow identifies a sales enquiry."
+      },
+      {
+        "label": "Lead routed",
+        "detail": "Details move into the lead handling path."
+      },
+      {
+        "label": "Human handoff",
+        "detail": "The sales team receives the context for its reply."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#b8f77d"
+  },
+  {
+    "slug": "whatsapp-agent",
+    "title": "WhatsApp AI Assistant",
+    "category": "CONVERSATIONAL AI",
+    "tagline": "Give inbound WhatsApp messages a consistent path.",
+    "problem": "An inbound message can be a routine question or a request for a person.",
+    "steps": [
+      {
+        "label": "Chat started",
+        "detail": "A visitor asks what the service covers."
+      },
+      {
+        "label": "Intent checked",
+        "detail": "The assistant reads the question and identifies the topic."
+      },
+      {
+        "label": "Reply prepared",
+        "detail": "The assistant prepares a response for the conversation."
+      },
+      {
+        "label": "Handoff requested",
+        "detail": "A request for a person is flagged for the team."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#91e8fd"
+  },
+  {
+    "slug": "ai-support-agent",
+    "title": "AI Support Agent",
+    "category": "AI CHATBOT",
+    "tagline": "Manage routine questions and escalate exceptions.",
+    "problem": "A business wants to respond to common requests while preserving staff visibility.",
+    "steps": [
+      {
+        "label": "Question received",
+        "detail": "A customer submits a common support question."
+      },
+      {
+        "label": "Request assessed",
+        "detail": "The workflow checks how to handle the request."
+      },
+      {
+        "label": "Response drafted",
+        "detail": "A response is prepared with the available information."
+      },
+      {
+        "label": "Exception routed",
+        "detail": "A request that needs staff attention moves to the review path."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#e0b5ff"
+  },
+  {
+    "slug": "lead-dashboard",
+    "title": "Lead Pipeline Dashboard",
+    "category": "CRM & ANALYTICS",
+    "tagline": "Make incoming leads and next actions visible.",
+    "problem": "A service business needs one place to review new leads and track pipeline progress.",
+    "steps": [
+      {
+        "label": "Lead submitted",
+        "detail": "A sample lead enters the intake flow."
+      },
+      {
+        "label": "Record visible",
+        "detail": "The new entry appears in the lead list."
+      },
+      {
+        "label": "Stage updated",
+        "detail": "The lead moves from new to contacted."
+      },
+      {
+        "label": "Pipeline reviewed",
+        "detail": "The team can review the pipeline and related activity."
+      }
+    ],
+    "status": "Next.js prototype",
+    "accent": "#ffd48b"
+  },
+  {
+    "slug": "real-estate-intake",
+    "title": "Real Estate Lead Intake",
+    "category": "CRM INTAKE",
+    "tagline": "Organize new property enquiries for agent follow-up.",
+    "problem": "Agents need a clear handoff when a prospect submits a property enquiry.",
+    "steps": [
+      {
+        "label": "Enquiry submitted",
+        "detail": "A prospect sends an enquiry about a listing."
+      },
+      {
+        "label": "Details captured",
+        "detail": "The intake records the enquiry and contact details."
+      },
+      {
+        "label": "Lead routed",
+        "detail": "The enquiry moves through the lead workflow."
+      },
+      {
+        "label": "Agent review",
+        "detail": "The agent sees the context for the next step."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#b8f77d"
+  },
+  {
+    "slug": "real-estate-follow-up",
+    "title": "Real Estate Lead Follow-Up",
+    "category": "LEAD NURTURING",
+    "tagline": "Keep property enquiries moving after first contact.",
+    "problem": "Property enquiries often require a follow-up after the initial message.",
+    "steps": [
+      {
+        "label": "Lead identified",
+        "detail": "An existing enquiry enters the follow-up workflow."
+      },
+      {
+        "label": "Follow-up prepared",
+        "detail": "The workflow prepares the next contact step."
+      },
+      {
+        "label": "Reply received",
+        "detail": "The prospect replies with a question about the property."
+      },
+      {
+        "label": "Agent follow-up",
+        "detail": "The conversation is ready for the assigned agent."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#91e8fd"
+  },
+  {
+    "slug": "shopify-recovery",
+    "title": "Shopify Cart Recovery",
+    "category": "ECOMMERCE FOLLOW-UP",
+    "tagline": "Follow up on an abandoned checkout.",
+    "problem": "A shopper leaves a cart before completing checkout.",
+    "steps": [
+      {
+        "label": "Cart abandoned",
+        "detail": "A sample shopper leaves before payment."
+      },
+      {
+        "label": "Recovery triggered",
+        "detail": "The event starts the AI-assisted recovery workflow."
+      },
+      {
+        "label": "Email prepared",
+        "detail": "A follow-up message is prepared for the shopper."
+      },
+      {
+        "label": "Next action logged",
+        "detail": "The recovery attempt is available for review."
+      }
+    ],
+    "status": "n8n workflow and email sample",
+    "accent": "#e0b5ff"
+  },
+  {
+    "slug": "lead-router",
+    "title": "Multi-Channel Lead Router",
+    "category": "CRM ROUTING",
+    "tagline": "Standardize leads before the team responds.",
+    "problem": "Leads from several channels arrive with different fields and formats.",
+    "steps": [
+      {
+        "label": "Lead received",
+        "detail": "A sample enquiry comes from an intake channel."
+      },
+      {
+        "label": "Fields normalized",
+        "detail": "The workflow maps the record to common lead fields."
+      },
+      {
+        "label": "Lead routed",
+        "detail": "The record moves to its follow-up path."
+      },
+      {
+        "label": "Owner notified",
+        "detail": "The assigned team receives the lead context."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#ffd48b"
+  },
+  {
+    "slug": "lender-crm",
+    "title": "Lender Submission Preparation",
+    "category": "GOHIGHLEVEL CRM",
+    "tagline": "Prepare records for a lender handoff.",
+    "problem": "A team needs to review CRM records before turning them into lender submissions.",
+    "steps": [
+      {
+        "label": "Record received",
+        "detail": "A sample opportunity enters the preparation flow."
+      },
+      {
+        "label": "Details collected",
+        "detail": "The workflow gathers the relevant record information."
+      },
+      {
+        "label": "Package prepared",
+        "detail": "The record is organized for the submission handoff."
+      },
+      {
+        "label": "Review ready",
+        "detail": "A team member can review the prepared package."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#b8f77d"
+  },
+  {
+    "slug": "brokerage-crm",
+    "title": "Brokerage Lead Automation",
+    "category": "CRM PIPELINE",
+    "tagline": "Give incoming brokerage enquiries a consistent route.",
+    "problem": "A brokerage team needs a repeatable way to handle new leads.",
+    "steps": [
+      {
+        "label": "Enquiry received",
+        "detail": "A synthetic brokerage lead starts the workflow."
+      },
+      {
+        "label": "Record prepared",
+        "detail": "Contact details are mapped for pipeline handling."
+      },
+      {
+        "label": "Lead routed",
+        "detail": "The record follows the appropriate automation path."
+      },
+      {
+        "label": "Next step visible",
+        "detail": "The team can see the context for follow-up."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#91e8fd"
+  },
+  {
+    "slug": "b2b-sales",
+    "title": "B2B Sales Enablement",
+    "category": "SALES AUTOMATION",
+    "tagline": "Support a repeatable sales operations process.",
+    "problem": "A sales team needs a more consistent handoff from incoming records to follow-up.",
+    "steps": [
+      {
+        "label": "Sales record received",
+        "detail": "A sample prospect record enters the workflow."
+      },
+      {
+        "label": "Context prepared",
+        "detail": "The workflow gathers information for the next step."
+      },
+      {
+        "label": "Task created",
+        "detail": "The next sales action is prepared."
+      },
+      {
+        "label": "Team review",
+        "detail": "The team can review the record and continue the process."
+      }
+    ],
+    "status": "n8n workflow sample",
+    "accent": "#e0b5ff"
+  }
+]

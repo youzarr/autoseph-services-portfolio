@@ -1,27 +1,31 @@
-# Autoseph | Automation Services
+# Autoseph · AI Chatbots & CRM Automation
 
-I build lead intake, follow-up, booking, customer support and back-office workflows for service businesses. My HVAC work focuses on the handoffs between a new enquiry, dispatch and the service calendar.
+I build automation for service businesses, from first enquiry to booking, support and follow-up.
 
-[HVAC case studies](case-studies/hvac.md) · [Full services catalog](SERVICES.md)
+**[Open the interactive portfolio](https://youzarr.github.io/autoseph-services-portfolio/)** · [View GitHub profile](https://github.com/youzarr)
 
-## Featured systems
+[![Missed Call Recovery animated project preview](docs/media/hvac-missed-call.gif)](projects/hvac-missed-call/)
 
-| System | Business problem | What you can review |
+## Projects
+
+Each project has its own demo, video walkthrough and workflow diagram. The demonstrations use fictional sample data.
+
+| Project | Focus | Walkthrough |
 | --- | --- | --- |
-| **Missed Call Recovery** | An unanswered call goes to voicemail while the team is on a job. | SMS intake, reply tracking, follow-up suppression and dispatcher escalation. |
-| **Lead Response & Booking** | Enquiries arrive from multiple channels and the team checks availability manually. | Lead qualification, calendar availability, appointment holds and confirmation by reply. |
-| **Customer Support & Service Management** | Routine messages and time-sensitive requests land in the same inbox. | Intent routing, policy and job lookup, ticket escalation and approval for sensitive changes. |
+| [HVAC Missed Call Recovery](projects/hvac-missed-call/) | sms & follow-up | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/hvac-missed-call/) |
+| [HVAC Lead Response & Booking](projects/hvac-booking/) | booking & dispatch | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/hvac-booking/) |
+| [HVAC Customer Support](projects/hvac-support/) | ai support & service | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/hvac-support/) |
+| [Dental AI Receptionist](projects/dental-receptionist/) | voice ai | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/dental-receptionist/) |
+| [WhatsApp AI & CRM Integration](projects/whatsapp-crm/) | whatsapp & crm | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/whatsapp-crm/) |
+| [WhatsApp AI Assistant](projects/whatsapp-agent/) | conversational ai | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/whatsapp-agent/) |
+| [AI Support Agent](projects/ai-support-agent/) | ai chatbot | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/ai-support-agent/) |
+| [Lead Pipeline Dashboard](projects/lead-dashboard/) | crm & analytics | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/lead-dashboard/) |
+| [Real Estate Lead Intake](projects/real-estate-intake/) | crm intake | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/real-estate-intake/) |
+| [Real Estate Lead Follow-Up](projects/real-estate-follow-up/) | lead nurturing | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/real-estate-follow-up/) |
+| [Shopify Cart Recovery](projects/shopify-recovery/) | ecommerce follow-up | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/shopify-recovery/) |
+| [Multi-Channel Lead Router](projects/lead-router/) | crm routing | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/lead-router/) |
+| [Lender Submission Preparation](projects/lender-crm/) | gohighlevel crm | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/lender-crm/) |
+| [Brokerage Lead Automation](projects/brokerage-crm/) | crm pipeline | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/brokerage-crm/) |
+| [B2B Sales Enablement](projects/b2b-sales/) | sales automation | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/b2b-sales/) |
 
-![Lead follow-up concept showing enquiry, reply, follow-up and human handoff](assets/03-lead-follow-up.png)
-
-## Browse by business need
-
-- [Sales, lead management and booking](SERVICES.md#sales-lead-management-and-booking)
-- [Customer support, messaging and voice](SERVICES.md#customer-support-messaging-and-voice)
-- [Operations, integrations and document workflows](SERVICES.md#operations-integrations-and-document-workflows)
-- [Web and CRM prototypes](SERVICES.md#web-and-crm-prototypes)
-- [Service designs](SERVICES.md#service-designs)
-
-The featured n8n workflows passed structural validation locally. Live integration testing and business results are pending. The visual above illustrates a self-initiated GoHighLevel concept.
-
-> For a walkthrough, pick the system closest to your workflow and bring one example of a request your team handles today.
+The three featured HVAC flows passed local structural validation. Live integrations require configuration and environment testing.
