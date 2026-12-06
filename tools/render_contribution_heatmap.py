@@ -99,33 +99,39 @@ def render_activity(login, contribution_calendar, as_of):
 
     total = sum(counts.values())
     month_max = max(1, max(counts.values()))
-    busiest = f"{busiest_day:%b %d} · {busiest_count}" if busiest_day else "—"
+    peak = max(counts, key=counts.get)
+    active_days = sum(count > 0 for _, count in days)
+    current = streak if previous and (as_of - previous).days <= 1 else 0
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-labelledby="title description">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" role="img" aria-labelledby="title description">',
         f'<title id="title">{escape(login)}’s monthly GitHub activity</title>',
-        f'<desc id="description">{total} contributions over 12 calendar months. Longest streak: {longest} days. Busiest day: {busiest}.</desc>',
-        '<style>@keyframes rise{from{transform:scaleY(.12);opacity:.35}to{transform:scaleY(1);opacity:1}}.bar{transform-box:fill-box;transform-origin:center bottom;animation:rise .85s ease-out both}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>',
-        '<rect width="880" height="270" rx="15" fill="#f1f1ef"/>',
-        '<text x="43" y="56" fill="#151618" font-family="Georgia,serif" font-size="32">Working in <tspan fill="#3158f6" font-style="italic">public</tspan></text>',
-        '<text x="836" y="55" text-anchor="end" fill="#5b5d65" font-family="monospace" font-size="12" letter-spacing="1">LAST 12 MONTHS</text>',
-        '<path d="M44 195H836" stroke="#d9dceb"/>',
+        f'<desc id="description">{total} contributions across {active_days} active days. Current streak: {current}. Longest streak: {longest}. Busiest day: {busiest_count} contributions.</desc>',
+        '<style>@keyframes rise{from{transform:scaleY(.14);opacity:.5}to{transform:scaleY(1);opacity:1}}.bar{transform-box:fill-box;transform-origin:center bottom;animation:rise .8s ease-out both}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>',
+        '<rect width="880" height="340" rx="15" fill="#f1f1ef"/>',
+        '<text x="40" y="56" fill="#61636b" font-family="monospace" font-size="12" letter-spacing="1">THE LAST 12 MONTHS ON GITHUB</text>',
+        f'<text x="38" y="113" fill="#151618" font-family="Georgia,serif" font-size="48">{total:,} <tspan font-style="italic">contributions</tspan></text>',
     ]
     for index, (period, count) in enumerate(counts.items()):
-        x = 48 + 66 * index
-        height = max(3, round(103 * count / month_max))
-        fill = "#3158f6" if count else "#dce1f5"
-        parts += [
-            f'<rect class="bar" style="animation-delay:{index*28}ms" x="{x}" y="{195-height}" width="40" height="{height}" rx="4" fill="{fill}"><title>{period:%B %Y}: {count} contributions</title></rect>',
-            f'<text x="{x+20}" y="216" text-anchor="middle" fill="#5b5d65" font-family="monospace" font-size="11">{period:%b}</text>',
-        ]
+        x = 40 + 48 * index
+        height = max(4, round(137 * count / month_max))
+        best = count > 0 and period == peak
+        fill = "#3158f6" if best else "#151618" if count else "#c8c9c6"
+        parts.append(f'<rect class="bar" style="animation-delay:{index*28}ms" x="{x}" y="{290-height}" width="37" height="{height}" rx="4" fill="{fill}"><title>{period:%B %Y}: {count} contributions</title></rect>')
+        if best:
+            parts.append(f'<text x="{x+18}" y="{280-height}" text-anchor="middle" fill="#2549d8" font-family="monospace" font-size="12">{count:,}</text>')
+        parts.append(f'<text x="{x+18}" y="313" text-anchor="middle" fill="#61636b" font-family="monospace" font-size="11">{period:%b}</text>')
 
-    parts += [
-        '<g fill="#393e53" font-family="monospace" font-size="13">',
-        f'<text x="44" y="248">CONTRIBUTIONS <tspan fill="#2549d8">{total}</tspan></text>',
-        f'<text x="440" y="248" text-anchor="middle">LONGEST STREAK <tspan fill="#2549d8">{longest} DAY{"S" if longest != 1 else ""}</tspan></text>',
-        f'<text x="836" y="248" text-anchor="end">BUSIEST DAY <tspan fill="#2549d8">{busiest}</tspan></text>',
-        '</g></svg>',
-    ]
+    for i, (value, label) in enumerate((
+        (f'{current} <tspan font-style="italic">days</tspan>', f"current streak · longest {longest}"),
+        (f'{active_days} <tspan fill="#74767c">/ {len(days)}</tspan>', "days with a contribution"),
+        (f"{busiest_count:,}", "contributions on the busiest day"),
+    )):
+        y = 103 + i * 89
+        parts.append(f'<text x="650" y="{y}" fill="#151618" font-family="Georgia,serif" font-size="37">{value}</text>')
+        parts.append(f'<text x="650" y="{y+25}" fill="#61636b" font-family="Arial,sans-serif" font-size="13">{label}</text>')
+        if i < 2:
+            parts.append(f'<path d="M650 {y+45}H840" stroke="#d8d9d6"/>')
+    parts.append('</svg>')
     return "\n".join(parts) + "\n"
 
 
