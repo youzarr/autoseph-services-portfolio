@@ -40,3 +40,7 @@ Six hands-on examples from the GoHighLevel portfolio. The workflows run with sam
 - [Booking & Reminders](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/booking/). Choose a time, confirm a booking and explore appointment reminders.
 - [Conversation AI](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/chat/). Try a sample chat and request a human handoff.
 - [One-Page Website](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/free-website/). Try a sample client site and prepare a website brief.
+
+## Original Autoseph website
+
+[Open the original website](https://autoseph-portfolio.vercel.app/). Vercel serves the complete static site from [`original-site/`](original-site/), including its original pages, demos, styles and media. The merged service showcase remains in [`docs/`](docs/).

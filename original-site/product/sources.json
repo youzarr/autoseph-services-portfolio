@@ -1,0 +1,42 @@
+{
+  "crm": {
+    "article_url": "https://help.gohighlevel.com/support/solutions/articles/155000003910-customize-opportunity-cards-in-board-view",
+    "original_image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/155034967173/original/XfykkqHnBzgIyvlUzaX_syB5eC1gWTEH5w.png?1729253051=",
+    "alt": "GoHighLevel Opportunities board with pipeline stages and opportunity cards"
+  },
+  "funnel": {
+    "article_url": "https://help.gohighlevel.com/support/solutions/articles/155000005610",
+    "original_image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/155048935841/original/H2kN5ygX6ZYaqOIyRUyvbo-HJYJqwH1TzA.png?1750948678=",
+    "alt": "GoHighLevel funnel builder with page preview and editing controls"
+  },
+  "booking": {
+    "article_url": "https://help.gohighlevel.com/support/solutions/articles/155000008428-calendar-setup-assistant-in-highlevel",
+    "original_image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/155078109436/original/fFB03_ckcZAEEQWBm26ID4LV1CEocv66Rg.png?1786442476=",
+    "alt": "GoHighLevel booking calendar setup with a preview"
+  },
+  "chat": {
+    "article_url": "https://help.gohighlevel.com/support/solutions/articles/155000004095-how-to-configure-bot-goals-in-conversation-ai",
+    "original_image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/155072918647/original/ZDk_9_-4yRzHctNb1XSnNd7t_zopEsQ71Q.png?1780580673=",
+    "alt": "GoHighLevel Conversation AI with bot goals and test chat"
+  },
+  "followup": {
+    "article": "https://help.gohighlevel.com/support/solutions/articles/155000001254-workflow-builder-walkthrough",
+    "alt": "HighLevel workflow canvas with email confirmation, tagging, internal notification and a wait step",
+    "original": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/155080299684/original/gJgGTZWrmv_KbFYs1gTbw6NrBbFnC79mOQ.jpeg?1788796149=",
+    "file": "followup.webp",
+    "originalWidth": 2880,
+    "originalHeight": 1626,
+    "width": 1600,
+    "height": 903
+  },
+  "followup-stop": {
+    "article": "https://help.gohighlevel.com/support/solutions/articles/48001239875-workflow-settings-overview",
+    "alt": "HighLevel workflow contact settings including Stop on response",
+    "original": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/155056949138/original/nxX3bXnH3EzfS8666CQ9IAZG5fD5oUsx2g.png?1761596041=",
+    "file": "followup-stop.webp",
+    "originalWidth": 2588,
+    "originalHeight": 736,
+    "width": 1600,
+    "height": 455
+  }
+}

@@ -3,37 +3,5 @@
   "framework": null,
   "buildCommand": "true",
   "installCommand": "true",
-  "outputDirectory": "docs",
-  "redirects": [
-    {
-      "source": "/crm/:path*",
-      "destination": "/gohighlevel/crm/:path*",
-      "permanent": false
-    },
-    {
-      "source": "/funnel/:path*",
-      "destination": "/gohighlevel/funnel/:path*",
-      "permanent": false
-    },
-    {
-      "source": "/followup/:path*",
-      "destination": "/gohighlevel/followup/:path*",
-      "permanent": false
-    },
-    {
-      "source": "/booking/:path*",
-      "destination": "/gohighlevel/booking/:path*",
-      "permanent": false
-    },
-    {
-      "source": "/chat/:path*",
-      "destination": "/gohighlevel/chat/:path*",
-      "permanent": false
-    },
-    {
-      "source": "/free-website/:path*",
-      "destination": "/gohighlevel/free-website/:path*",
-      "permanent": false
-    }
-  ]
+  "outputDirectory": "original-site"
 }
