@@ -44,3 +44,5 @@ Six hands-on examples from the GoHighLevel portfolio. The workflows run with sam
 ## Original Autoseph website
 
 [Open the original website](https://autoseph-portfolio.vercel.app/). Vercel serves the complete static site from [`original-site/`](original-site/), including its original pages, demos, styles and media. The merged service showcase remains in [`docs/`](docs/).
+
+[Original profile and credentials](original-portfolio/PROFILE.md) · [Original source, assets and build instructions](original-portfolio/)
