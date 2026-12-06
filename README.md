@@ -1,4 +1,4 @@
-# Autoseph · AI Chatbots & CRM Automation
+# Auth Service Portfolio
 
 I build automation for service businesses, from first enquiry to booking, support and follow-up.
 
@@ -29,3 +29,14 @@ Each project has its own demo, video walkthrough and workflow diagram. The demon
 | [B2B Sales Enablement](projects/b2b-sales/) | sales automation | [Try demo](https://youzarr.github.io/autoseph-services-portfolio/b2b-sales/) |
 
 The three featured HVAC flows passed local structural validation. Live integrations require configuration and environment testing.
+
+## GoHighLevel demos
+
+Six hands-on examples from the GoHighLevel portfolio. The workflows run with sample data.
+
+- [CRM & Sales Pipeline](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/crm/). Assign an owner and move a sample opportunity through the pipeline.
+- [Sales Funnel](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/funnel/). Walk through the path from a visitor’s interest to a new enquiry.
+- [Lead Follow-Up](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/followup/). See how the workflow changes when a lead replies.
+- [Booking & Reminders](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/booking/). Choose a time, confirm a booking and explore appointment reminders.
+- [Conversation AI](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/chat/). Try a sample chat and request a human handoff.
+- [One-Page Website](https://youzarr.github.io/autoseph-services-portfolio/gohighlevel/free-website/). Try a sample client site and prepare a website brief.
