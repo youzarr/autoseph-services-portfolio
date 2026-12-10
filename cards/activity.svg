@@ -33,7 +33,7 @@
 <text x="650" y="103" fill="#151618" font-family="Georgia,serif" font-size="37">0 <tspan font-style="italic">days</tspan></text>
 <text x="650" y="128" fill="#61636b" font-family="Arial,sans-serif" font-size="13">current streak · longest 2</text>
 <path d="M650 148H840" stroke="#d8d9d6"/>
-<text x="650" y="192" fill="#151618" font-family="Georgia,serif" font-size="37">5 <tspan fill="#74767c">/ 343</tspan></text>
+<text x="650" y="192" fill="#151618" font-family="Georgia,serif" font-size="37">5 <tspan fill="#74767c">/ 344</tspan></text>
 <text x="650" y="217" fill="#61636b" font-family="Arial,sans-serif" font-size="13">days with a contribution</text>
 <path d="M650 237H840" stroke="#d8d9d6"/>
 <text x="650" y="281" fill="#151618" font-family="Georgia,serif" font-size="37">36</text>
